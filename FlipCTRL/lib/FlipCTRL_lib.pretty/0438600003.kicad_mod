@@ -1,0 +1,138 @@
+(footprint "0438600003"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -9 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3e47c324-26bc-42f2-97b3-a90d575f5a44")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "0438600003"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "098de4de-c180-413b-b273-8ae70b956686")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a8ad703c-6539-4903-9833-d13de9ef529f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "944ad972-94e9-4ea3-ac7d-379b7c902709")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -8 -10)
+		(end 8 5.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0d30397d-09d8-40bc-b9bb-a6c5a63ed782")
+	)
+	(fp_rect
+		(start -7.875 -9.9)
+		(end 7.875 5.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d9256397-e858-453f-a0fc-f108d6618f3d")
+	)
+	(pad "" np_thru_hole circle
+		(at -6.35 0)
+		(size 1 1)
+		(drill 3.25)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "b17dfa80-1162-4f29-a620-ca9cfada8e5a")
+	)
+	(pad "" np_thru_hole circle
+		(at 6.35 0)
+		(size 1 1)
+		(drill 3.25)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "201eb1a7-35ca-4207-bc5e-2408ff7a46bb")
+	)
+	(pad "1" thru_hole circle
+		(at 1.52 -2.54)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c67e7eaf-0795-4554-ae52-258a23261b16")
+	)
+	(pad "2" thru_hole circle
+		(at 0.51 -4.32)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "89b0699e-2af2-4b4c-93e1-e6c1e94e7167")
+	)
+	(pad "3" thru_hole circle
+		(at -0.51 -2.54)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b5871300-c18a-4485-91f7-c8fd00479fef")
+	)
+	(pad "4" thru_hole circle
+		(at -1.52 -4.32)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5bc5ffb9-155e-4f68-9165-bb657c050cfd")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/FlipCTRL_lib.pretty/3D Models/0438600003.stp"
+		(offset
+			(xyz 0 2.4 6.6)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
